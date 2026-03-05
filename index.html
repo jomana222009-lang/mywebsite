@@ -1,0 +1,146 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - الرئيسية</title>
+    <style>
+        /* إعدادات عامة */
+        body {
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #004a99;
+            direction: rtl;
+        }
+
+        /* القائمة العلوية */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+        }
+
+        .logo { font-weight: bold; font-size: 24px; color: #004a99; text-decoration: none; }
+        
+        .btn-cyan {
+            background-color: #00acc1;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-cyan:hover { background-color: #008c9e; transform: scale(1.05); }
+
+        /* قسم الهيرو: الصورة والنص جنب بعض */
+        .hero-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 40px 10%;
+            gap: 40px;
+        }
+
+        /* صورة الكلاب على اليمين */
+        .hero-image { flex: 1; text-align: right; }
+        .hero-image img {
+            width: 100%;
+            max-width: 450px; /* حجم الصورة المثالي */
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* النصوص على اليسار */
+        .hero-content { flex: 1; text-align: left; }
+        .hero-content h1 { font-size: 45px; margin-bottom: 10px; color: #004a99; }
+        .hero-content p { color: #666; font-size: 18px; margin-bottom: 30px; }
+
+        /* عنوان الخدمات */
+        .services-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        /* شبكة البطاقات */
+        .cards-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 0 5% 100px;
+        }
+
+        .simple-box {
+            width: 280px;
+            background: #fff;
+            padding: 40px 20px;
+            border-radius: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            transition: 0.3s;
+        }
+        .simple-box:hover { transform: translateY(-10px); }
+
+        .icon { font-size: 50px; margin-bottom: 20px; }
+        .package-name { font-size: 26px; font-weight: bold; margin-bottom: 15px; text-decoration: underline; }
+        .package-desc { color: #777; font-size: 16px; margin-bottom: 25px; }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="booking.html" class="btn-cyan">ابدأ الآن</a>
+        <div class="logo">Loving Homes 🐾</div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="hero-image">
+            <img src="dog.jpg" alt="مجموعة كلاب">
+        </div>
+        <div class="hero-content">
+            <h1>أجمل رعاية لكلبك كينك</h1>
+            <p>خدمات متكاملة وآمنة لرعاية الكلاب باحترافية عالية يومياً.</p>
+            <a href="booking.html" class="btn-cyan" style="padding: 15px 40px; font-size: 20px;">احجز خدمتك الآن</a>
+        </div>
+    </header>
+
+    <h2 class="services-title">خدماتنا وحزمنا</h2>
+
+    <div class="cards-grid">
+        <div class="simple-box">
+            <span class="icon">⭐</span>
+            <span class="package-name">المميزة</span>
+            <p class="package-desc">رعاية شاملة ورفاهية قصوى لكلبك.</p>
+            <a href="premium.html" class="btn-cyan" style="font-size: 14px;">عرض التفاصيل</a>
+        </div>
+
+        <div class="simple-box">
+            <span class="icon">🐾</span>
+            <span class="package-name">الكلاسيكية</span>
+            <p class="package-desc">الخيار المثالي للرعاية اليومية المعتادة.</p>
+            <a href="classic.html" class="btn-cyan" style="font-size: 14px;">عرض التفاصيل</a>
+        </div>
+
+        <div class="simple-box">
+            <span class="icon">☀️</span>
+            <span class="package-name">اليومية</span>
+            <p class="package-desc">رعاية سريعة وممتعة لعدة ساعات.</p>
+            <a href="daily.html" class="btn-cyan" style="font-size: 14px;">عرض التفاصيل</a>
+        </div>
+    </div>
+
+</body>
+</html>

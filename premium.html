@@ -1,0 +1,223 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمة المميزة - Loving Homes</title>
+    <style>
+        /* إعدادات عامة */
+        body {
+            background-color: #fcfdfe;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #004a99;
+            direction: rtl;
+        }
+
+        /* القائمة العلوية */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: #ffffff;
+            border-bottom: 2px solid #eef2f6;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .logo { 
+            font-weight: bold; 
+            font-size: 26px; 
+            color: #004a99; 
+            text-decoration: none; 
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-status {
+            color: #d4af37;
+            font-weight: bold;
+            font-size: 15px;
+            background: #fff9e6;
+            padding: 6px 18px;
+            border-radius: 20px;
+            border: 1px solid #fceabb;
+            box-shadow: 0 2px 8px rgba(212, 175, 55, 0.1);
+        }
+
+        /* حاوية المحتوى الرئيسي */
+        .details-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 5%;
+            min-height: 85vh;
+            background: radial-gradient(circle at center, #ffffff 0%, #f4f9ff 100%);
+        }
+
+        /* كرت الخدمة الفاخر المطور */
+        .info-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 650px;
+            padding: 60px 50px;
+            border-radius: 50px;
+            box-shadow: 0 30px 70px rgba(0, 74, 153, 0.12);
+            text-align: center;
+            border-top: 15px solid #d4af37; /* ذهبي ليعبر عن التميز */
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.9s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* شارة الـ VIP المائلة */
+        .info-card::before {
+            content: 'PREMIUM VIP';
+            position: absolute;
+            top: 25px;
+            left: -35px;
+            background: linear-gradient(45deg, #d4af37, #f2d06b);
+            color: #fff;
+            padding: 8px 45px;
+            transform: rotate(-45deg);
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .main-icon {
+            font-size: 90px;
+            margin-bottom: 20px;
+            display: inline-block;
+            filter: drop-shadow(0 15px 20px rgba(212, 175, 55, 0.4));
+            animation: crownFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes crownFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .info-card h1 {
+            font-size: 38px;
+            margin-bottom: 40px;
+            color: #004a99;
+            font-weight: 900;
+            background: linear-gradient(to bottom, #004a99, #002d5d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* قائمة المميزات الفاخرة */
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 auto 50px;
+            text-align: right;
+            max-width: 520px;
+        }
+
+        .features-list li {
+            font-size: 20px;
+            color: #334;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 25px;
+            border-radius: 25px;
+            background: #fffcf5;
+            transition: all 0.4s ease;
+            border: 1px solid #fdf2d5;
+        }
+
+        .features-list li:hover {
+            background: #ffffff;
+            transform: scale(1.04) translateX(-10px);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+            border-color: #d4af37;
+        }
+
+        .features-list li::before {
+            content: '👑'; /* تاج بدل النجمة لزيادة الفخامة */
+            font-size: 20px;
+            background: #fff9e6;
+            min-width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.1);
+        }
+
+        /* زر الرجوع الملكي */
+        .btn-back {
+            background: linear-gradient(135deg, #d4af37, #aa8a2e); /* تدرج ذهبي */
+            color: white;
+            padding: 18px 75px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 20px;
+            transition: 0.5s;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border: none;
+        }
+
+        .btn-back:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+            filter: brightness(1.1);
+        }
+
+        /* تحسينات الموبايل */
+        @media (max-width: 600px) {
+            .details-container { padding: 40px 5%; }
+            .info-card { padding: 45px 25px; border-radius: 40px; }
+            .info-card h1 { font-size: 32px; }
+            .features-list li { font-size: 18px; padding: 15px; }
+            .main-icon { font-size: 70px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            Loving Homes 🐾
+        </a>
+        <div class="nav-status">VIP - التجربة الأفخم</div>
+    </nav>
+
+    <div class="details-container">
+        <div class="info-card">
+            <span class="main-icon">👑</span>
+            <h1>الخدمة المميزة</h1>
+            
+            <ul class="features-list">
+                <li>رعاية VIP كاملة وشاملة لضمان سعادة كلبك القصوى.</li>
+                <li>تغطية حصرية (صور وفيديوهات بدقة عالية) تصلك أولاً بأول.</li>
+                <li>وجبات طازجة مخصصة يتم تحضيرها بعناية فائقة.</li>
+                <li>جلسات تدريب وتعديل سلوك مع خبراء معتمدين.</li>
+                <li>استحمام ملكي (Spa) وعناية كاملة بالفرو والأظافر.</li>
+            </ul>
+
+            <a href="index.html" class="btn-back">رجوع للرئيسية</a>
+        </div>
+    </div>
+
+</body>
+</html>

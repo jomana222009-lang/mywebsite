@@ -1,0 +1,194 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحزمة الكلاسيكية - Loving Homes</title>
+    <style>
+        /* إعدادات عامة */
+        body {
+            background-color: #f8fbff; /* لون خلفية هادئ ومريح */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #004a99;
+            direction: rtl;
+        }
+
+        /* القائمة العلوية */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: #ffffff;
+            border-bottom: 2px solid #eef2f6;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .logo { 
+            font-weight: bold; 
+            font-size: 26px; 
+            color: #004a99; 
+            text-decoration: none; 
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-status {
+            color: #00acc1;
+            font-weight: bold;
+            font-size: 15px;
+            background: #e0f7f9;
+            padding: 6px 15px;
+            border-radius: 20px;
+        }
+
+        /* حاوية المحتوى الرئيسي */
+        .details-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 5%;
+            min-height: 80vh;
+        }
+
+        /* كرت الخدمة المطور */
+        .info-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 600px;
+            padding: 50px 40px;
+            border-radius: 40px;
+            box-shadow: 0 25px 60px rgba(0, 74, 153, 0.08);
+            text-align: center;
+            border-top: 12px solid #00acc1;
+            animation: slideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .main-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            display: inline-block;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+        }
+
+        .info-card h1 {
+            font-size: 34px;
+            margin-bottom: 35px;
+            color: #004a99;
+            font-weight: 800;
+        }
+
+        /* قائمة المميزات التفاعلية */
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 auto 45px;
+            text-align: right;
+            max-width: 480px;
+        }
+
+        .features-list li {
+            font-size: 19px;
+            color: #445;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 15px 20px;
+            border-radius: 20px;
+            background: #fcfdfe;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .features-list li:hover {
+            background: #ffffff;
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0, 172, 193, 0.1);
+            border-color: #e0f7f9;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            color: #00acc1;
+            font-weight: 900;
+            font-size: 20px;
+            background: #e0f7f9;
+            min-width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: inset 0 0 5px rgba(0, 172, 193, 0.1);
+        }
+
+        /* زر الرجوع المحسن */
+        .btn-back {
+            background: linear-gradient(135deg, #00acc1, #008c9e);
+            color: white;
+            padding: 16px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 19px;
+            transition: 0.4s;
+            display: inline-block;
+            box-shadow: 0 8px 25px rgba(0, 172, 193, 0.3);
+        }
+
+        .btn-back:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 172, 193, 0.4);
+            filter: brightness(1.1);
+        }
+
+        /* تحسينات الموبايل */
+        @media (max-width: 600px) {
+            .details-container { padding: 40px 5%; }
+            .info-card { padding: 35px 25px; border-radius: 30px; }
+            .info-card h1 { font-size: 28px; }
+            .features-list li { font-size: 17px; padding: 12px; }
+            .logo { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            Loving Homes 🐾
+        </a>
+        <div class="nav-status">الحزمة الأكثر طلباً</div>
+    </nav>
+
+    <div class="details-container">
+        <div class="info-card">
+            <span class="main-icon">🐾</span>
+            <h1>الحزمة الكلاسيكية</h1>
+            
+            <ul class="features-list">
+                <li>رعاية نهارية كاملة خلال الساعات الرسمية.</li>
+                <li>جلسات لعب جماعية ممتعة تحت إشرافنا.</li>
+                <li>توفير مياه عذبة ومساحة مريحة للقيلولة.</li>
+                <li>متابعة السلوك العام لكلبك وإبلاغك بالمستجدات.</li>
+                <li>بيئة آمنة ونظيفة تماماً لكلبك طوال الوقت.</li>
+            </ul>
+
+            <a href="index.html" class="btn-back">رجوع للرئيسية</a>
+        </div>
+    </div>
+
+</body>
+</html>

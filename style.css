@@ -1,0 +1,99 @@
+ /* تنسيق يطابق الصورة الأصلية تماماً */
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #004a99;
+    text-decoration: none;
+}
+
+.btn-cyan {
+    background-color: #00acc1;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* القسم الرئيسي: النص يمين والصورة يسار */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 10%;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    color: #004a99;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.hero-img img {
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* قسم الخدمات */
+.services-title {
+    text-align: center;
+    color: #004a99;
+    margin: 50px 0;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 50px;
+}
+
+.card {
+    background: #fff;
+    width: 260px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.card h3 {
+    color: #004a99;
+    text-decoration: underline;
+    margin: 15px 0;
+}
+
+.card ul {
+    text-align: right;
+    list-style: none;
+    padding: 0;
+    color: #444;
+}
+
+.card li { margin: 10px 0; }
